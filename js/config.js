@@ -6,7 +6,7 @@
 window.APP_CONFIG = {
   // Isi dengan URL Web App Google Apps Script BARU (berakhiran /exec) setelah deployment.
   // Selama kosong, website menolak pengiriman jawaban (aman untuk pengujian).
-  APPS_SCRIPT_URL: "",
+  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycby2ccoWSMXJe0j69BhSvbLXbR7QpCKRT7WmEStucw6XwuhU3EsLPvUxMIWTaBm9tSR1/exec",
 
   INSTRUMENT_VERSION: "disertasi-v1.0",
 
